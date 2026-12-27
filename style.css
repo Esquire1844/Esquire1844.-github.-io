@@ -347,3 +347,18 @@ footer {
     border-radius: 15px;
     display: block;
 }
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+        flex: none;
+        width: 220px;
+    }
+
+    .hero-image img {
+        height: 260px;
+    }
+}
